@@ -54,7 +54,7 @@ input,textarea{outline:none}
 <div id="root"></div>
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 <script type="text/babel" data-presets="react">
 const CFG={"slug": "previsao-climatica-agro", "titulo": "Previsão Climática Agrícola", "vertical": "Agro", "descricao": "Previsão climática focada no agro com IA. Antecipa geadas, secas e chuvas por região para proteger a lavoura e planejar operações.", "ia": ["ML", "Time Series", "Climate"], "demo": "forecast", "fonte": "INMET + INPE", "fonteUrl": "https://portal.inmet.gov.br", "kpis": [{"label": "Acurácia", "value": "89%", "delta": "+11%"}, {"label": "Horizonte", "value": "15 dias", "delta": ""}, {"label": "Geada", "value": "alerta", "delta": ""}, {"label": "Perdas", "value": "-34%", "delta": ""}], "chartType": "line", "chartLabel": "Previsão Climática", "series": [61.3, 65.2, 70.9, 77.3, 83.2, 79.4, 81.4, 80.9, 78.5, 75.0, 71.8, 69.9, 70.1, 72.8, 77.6, 83.8, 90.1, 95.4, 98.7, 99.5, 98.1, 95.1, 91.6, 88.8], "features": ["Alerta de geada e seca", "Previsão de chuva por região", "Janela ótima de operação", "Proteção da lavoura"], "color": "#22c55e", "icon": "🌱", "portfolioUrl": "https://jhondados.github.io/portfolio", "githubUser": "jhondados"};
 const {useState,useEffect,useRef,useMemo}=React;
